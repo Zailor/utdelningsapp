@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T20:54:32.645Z",
+  "generated": "2026-12-21T23:21:03.526Z",
   "config": {
     "window": 40,
     "dropAt": "open",
@@ -32,23 +32,6 @@
         2026
       ],
       "avgGainPct": 0.015401399063456429
-    },
-    {
-      "name": "BioArctic B",
-      "yield": 0.53475935828877,
-      "window": 40,
-      "n": 2,
-      "fillRate": 100,
-      "medianRec": 0,
-      "fellRate": 50,
-      "avgRatio": 0.6500015,
-      "maxRec": 0,
-      "recentFill": 100,
-      "years": [
-        2019,
-        2026
-      ],
-      "avgGainPct": 0.04858788630434762
     },
     {
       "name": "Engcon B",
@@ -154,20 +137,20 @@
     },
     {
       "name": "Lundin Gold",
-      "yield": 6.780748456512406,
+      "yield": 6.774399466824099,
       "window": 40,
       "n": 18,
       "fillRate": 100,
       "medianRec": 1.5,
       "fellRate": 5.555555555555555,
-      "avgRatio": -0.07117595912894788,
+      "avgRatio": -0.07133790942098539,
       "maxRec": 21,
       "recentFill": 100,
       "years": [
         2022,
         2026
       ],
-      "avgGainPct": 0.03087305492178741
+      "avgGainPct": 0.0308695565844966
     },
     {
       "name": "AstraZeneca",
@@ -494,7 +477,7 @@
     },
     {
       "name": "Vitec B",
-      "yield": 1.2560387002501852,
+      "yield": 1.5734990310826498,
       "window": 40,
       "n": 27,
       "fillRate": 92.5925925925926,
