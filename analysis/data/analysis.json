@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T22:35:29.286Z",
+  "generated": "2026-12-31T22:20:11.093Z",
   "config": {
     "window": 40,
     "dropAt": "open",
@@ -32,6 +32,23 @@
         2026
       ],
       "avgGainPct": 0.015401399063456429
+    },
+    {
+      "name": "BioArctic B",
+      "yield": 0.5296610083877271,
+      "window": 40,
+      "n": 2,
+      "fillRate": 100,
+      "medianRec": 0,
+      "fellRate": 50,
+      "avgRatio": 0.6500015,
+      "maxRec": 0,
+      "recentFill": 100,
+      "years": [
+        2019,
+        2026
+      ],
+      "avgGainPct": 0.04858788630434762
     },
     {
       "name": "Engcon B",
